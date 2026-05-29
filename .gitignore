@@ -1,0 +1,4 @@
+2_Model_Training/model_svr.pkl
+2_Model_Training/X_train.csv
+*.pkl
+*.csv
