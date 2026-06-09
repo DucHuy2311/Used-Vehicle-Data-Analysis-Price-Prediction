@@ -31,10 +31,9 @@ BTL_KHDL/
 │   ├── *.csv                                 [Results & metrics]
 │   └── *.png                                 [Evaluation charts]
 │
-├── Model.ipynb                    [File gốc - chưa refactor]
-├── Trực quan .ipynb               [File gốc - chưa refactor]
+├── Crawl_Data                      [folder crawl data]
 └── README_MAIN.md                 [File này - Hướng dẫn chung]
-```
+
 
 ---
 
@@ -45,22 +44,24 @@ BTL_KHDL/
 **Folder:** `1_Data_Visualization/`
 
 ```
+
 1️⃣ 01_data_loading_and_cleaning.ipynb
-   • Load CSV từ Google Drive
-   • Xóa missing values & duplicates
-   • Xử lý outliers (IQR method)
-   • Output: data_cleaned.csv
+• Load CSV từ Google Drive
+• Xóa missing values & duplicates
+• Xử lý outliers (IQR method)
+• Output: data_cleaned.csv
 
 2️⃣ 02_exploratory_analysis.ipynb
-   • Thống kê mô tả
-   • Feature engineering (Hãng xe, Dòng xe, Thành phố)
-   • Phân tích tương quan
-   • Output: data_with_features.csv + correlation_matrix.png
+• Thống kê mô tả
+• Feature engineering (Hãng xe, Dòng xe, Thành phố)
+• Phân tích tương quan
+• Output: data_with_features.csv + correlation_matrix.png
 
 3️⃣ 03_distribution_analysis.ipynb
-   • Vẽ 10+ biểu đồ phân phối
-   • Boxplot, histogram, scatter, countplot, pie chart
-   • Output: 10 PNG files
+• Vẽ 10+ biểu đồ phân phối
+• Boxplot, histogram, scatter, countplot, pie chart
+• Output: 10 PNG files
+
 ```
 
 **Mục đích:** Hiểu rõ dữ liệu, phát hiện patterns & anomalies, chuẩn bị cho ML.
@@ -72,29 +73,24 @@ BTL_KHDL/
 **Folder:** `2_Model_Training/`
 
 ```
+
 1️⃣ 01_data_preprocessing.ipynb
-   • Load data_with_features.csv từ folder 1
-   • Scale numeric features (StandardScaler)
-   • One-hot encoding categorical features
-   • Train-test split (70:30)
-   • Output: X_train, X_test, y_train, y_test + feature_names.txt
+• Load data_with_features.csv từ folder 1
+• Scale numeric features (StandardScaler)
+• One-hot encoding categorical features
+• Train-test split (70:30)
+• Output: X_train, X_test, y_train, y_test + feature_names.txt
 
 2️⃣ 02_model_training.ipynb
-   • Huấn luyện 3 models:
-     - Linear Regression (baseline)
-     - Ridge Regression (L2 regularization)
-     - SVR (Support Vector Regression)
-   • Output: 3 .pkl files + predictions_all_models.csv
+• Huấn luyện 3 models: - Linear Regression (baseline) - Ridge Regression (L2 regularization) - SVR (Support Vector Regression)
+• Output: 3 .pkl files + predictions_all_models.csv
 
 3️⃣ 03_model_evaluation.ipynb
-   • Tính 4 metrics: MAE, MSE, RMSE, R²
-   • Vẽ 7 biểu đồ:
-     - Metrics comparison
-     - Actual vs Predicted (3 charts)
-     - Residuals analysis
-     - Feature Importance (2 charts)
-   • Output: 7 PNG files + 3 CSV files
-```
+• Tính 4 metrics: MAE, MSE, RMSE, R²
+• Vẽ 7 biểu đồ: - Metrics comparison - Actual vs Predicted (3 charts) - Residuals analysis - Feature Importance (2 charts)
+• Output: 7 PNG files + 3 CSV files
+
+````
 
 **Mục đích:** Xây dựng, huấn luyện, và đánh giá các mô hình ML; chọn model tốt nhất.
 
@@ -185,7 +181,7 @@ BTL_KHDL/
 
 2. Mở 1_Data_Visualization/03_distribution_analysis.ipynb
    Run All → Xem 10+ biểu đồ
-```
+````
 
 ### **Chạy toàn bộ pipeline (30-60 phút)**
 
